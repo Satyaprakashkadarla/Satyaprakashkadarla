@@ -53,7 +53,7 @@
 | 🏆 Achievement                         | 📊 Result                          |
 | -------------------------------------- | ---------------------------------- |
 | **LeetCode**                           | **Top 2.2%**                       |
-| **LeetCode Problems Solved**           | **1000+**                           |
+| **LeetCode Problems Solved**           | **1000+**                          |
 | **GFG DSA College Leaderboard**        | **Rank #1 in College**             |
 | **LeetCode Weekly Contest 434**        | **Global Rank 270 / 28,851**       |
 | **LeetCode Weekly Contest 456**        | **Global Rank 686 / 29,270**       |
@@ -62,10 +62,10 @@
 | **Walmart Sparkathon 2025**            | **Top 50% / 25,000+ participants** |
 | **Code Clash 2025**                    | **Rank 805 / 10,000 participants** |
 | **Oracle**                             | **Certified Java Programmer**      |
+| **Oracle**                             | **Agentic AI Certified Foundations Associate** |
 | **AWS**                                | **Cloud Practitioner Certified**   |
 
 ---
-
 ### 🔗 Connect With Me
 
 <p align="left">
