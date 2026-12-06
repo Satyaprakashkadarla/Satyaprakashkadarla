@@ -226,13 +226,7 @@ Generative AI
 
 ---
 
-### 📊 GitHub Stats
 
-<p align="center">
-  <a href="https://git.io/streak-stats">
-    <img src="https://github-readme-streak-stats-eight.vercel.app/?user=satyaprakashkadarla&theme=dark&hide_border=true" width="60%" />
-  </a>
-</p>
 
 ---
 
